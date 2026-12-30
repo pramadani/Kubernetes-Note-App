@@ -18,7 +18,7 @@ Open http://localhost. Compose also uses ports 5000 and 5432, so all three need 
 
 The files in `kube` use the published images `pramadani/note-front` and `pramadani/note-back`.
 
-First, change `image: postgres` to `image: postgres:17` in `kube/db-deployment.yaml`. Newer versions keep their data in a different folder and won't start with this setup.
+The database stays on `postgres:17` because newer images keep their data in a different folder and won't start with this setup.
 
 ```sh
 kubectl apply -f kube/
